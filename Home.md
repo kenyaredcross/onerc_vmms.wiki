@@ -4,7 +4,7 @@ The **Volunteer and Member Management System (VMMS)** is a comprehensive extensi
 
 Perfect for organizations managing humanitarian, community, or professional networks.
 
-![VMMS Overview](./onerc_vmms/docs/images/workspace.png)
+![VMMS Overview](./images/workspace.png)
 
 ---
 
@@ -132,10 +132,9 @@ bench --site [site_name] install-app onerc_vmms
 
 Need help? Browse detailed guides, FAQs, or open an issue in our GitHub repository.
 
-[![Full Documentation](https://img.shields.io/badge/Full_Documentation-6366F1?style=for-the-badge&logo=readthedocs&logoColor=fff)](https://github.com/kenyaredcross/onerc_vmms.git)
+[![Github](https://img.shields.io/badge/Github-6366F1?style=for-the-badge&logo=readthedocs&logoColor=fff)](https://github.com/kenyaredcross/onerc_vmms.git)
 [![ERPNext Docs](https://img.shields.io/badge/ERPNext_Docs-FF6B6B?style=for-the-badge&logo=erpnext&logoColor=fff)](https://docs.erpnext.com)
 [![Frappe Framework](https://img.shields.io/badge/Frappe_Framework-00C49A?style=for-the-badge&logo=frappe&logoColor=fff)](https://frappeframework.com/docs)
 [![Community Forum](https://img.shields.io/badge/Community_Forum-F59E0B?style=for-the-badge&logo=discourse&logoColor=fff)](https://discuss.frappe.io)
 [![Report Issue](https://img.shields.io/badge/Report_Issue-E63946?style=for-the-badge&logo=githubissues&logoColor=fff)](https://github.com/kenyaredcross/onerc_vmms.git/issues)
 [![Website](https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=fff)](https://navari.co.ke)
-
