@@ -119,11 +119,11 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 
 <div style="display: flex; align-items: center;">
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="./Personnel.md" style="margin-right: 10px;">
+  <a href="./Personnel" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 

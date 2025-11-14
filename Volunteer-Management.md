@@ -144,22 +144,22 @@ Volunteers, once onboarded, gain access to multiple standard ERPNext modules —
 
 ## Related Documents
 
-- [User](./doctypes/User.md)
-- [Personnel](./doctypes/Personnel.md)
-- [Settings](./doctypes/Settings.md)
-- [Deployment Tool](./Deployment-Tool.md)
-- [Deployment Terms of Reference](./doctypes/TOR.md)
-- [Opportunity Applicant](./doctypes/Opportunity-Applicant.md)
+- [User](./doctypes/User)
+- [Personnel](./doctypes/Personnel)
+- [Settings](./doctypes/Settings)
+- [Deployment Tool](./Deployment-Tool)
+- [Deployment Terms of Reference](./doctypes/TOR)
+- [Opportunity Applicant](./doctypes/Opportunity-Applicant)
 
 ## Navigation
 
 <div style="display: flex; align-items: center;">
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="Membership-Management.md" style="margin-right: 10px;">
+  <a href="Membership-Management" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 
@@ -169,15 +169,15 @@ Volunteers, once onboarded, gain access to multiple standard ERPNext modules —
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./Membership-Management.md" style="margin-right: 10px;">
+  <a href="./Membership-Management" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="./Events.md" style="margin-right: 10px;">
+  <a href="./Events" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 

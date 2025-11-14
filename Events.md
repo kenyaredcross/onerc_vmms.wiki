@@ -4,11 +4,11 @@
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./Opportunities.md" style="margin-right: 10px;">
+  <a href="./Opportunities" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 

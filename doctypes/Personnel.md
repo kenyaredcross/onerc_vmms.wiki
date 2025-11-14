@@ -42,15 +42,15 @@ This ensures:
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./User.md" style="margin-right: 10px;">
+  <a href="./User" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="./Settings.md" style="margin-right: 10px;">
+  <a href="./Settings" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 

@@ -86,15 +86,15 @@ This transition ensures compatibility with the Volunteer and Member Management S
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./Membership.md" style="margin-right: 10px;">
+  <a href="./Membership" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="./Opportunity-Applicant.md" style="margin-right: 10px;">
+  <a href="./Opportunity-Applicant" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 

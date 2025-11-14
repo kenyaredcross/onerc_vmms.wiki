@@ -172,11 +172,11 @@ Internal Opportunity Openings can define _Required Skills_ which, once verified 
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./Opportunity-Opening.md" style="margin-right: 10px;">
+  <a href="./Opportunity-Opening" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 

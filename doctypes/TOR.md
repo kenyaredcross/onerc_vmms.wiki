@@ -137,15 +137,15 @@ Lists employees or accompanying personnel for the mission.
 
 <div style="display: flex; align-items: center;">
 
-  <a href="./Deployment-Tool.md" style="margin-right: 10px;">
+  <a href="./Deployment-Tool" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/←%20Previous-1E3A8A?style=for-the-badge" />
   </a>
 
-  <a href="Home.md" style="margin-right: 10px;">
+  <a href="Home" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/⌂%20Home-047857?style=for-the-badge" />
   </a>
 
-  <a href="./Member.md" style="margin-right: 10px;">
+  <a href="./Member" style="margin-right: 10px;">
     <img height="34" src="https://img.shields.io/badge/Next%20→-6D28D9?style=for-the-badge" />
   </a>
 

@@ -8,7 +8,7 @@ Perfect for organizations managing humanitarian, community, or professional netw
 
 ---
 
-## [Volunteer Management](./onerc_vmms/docs/Volunteer-Management.md)
+## [Volunteer Management](./Volunteer-Management)
 
 A complete module for onboarding, organizing, and deploying volunteers across programs and events.
 
@@ -31,11 +31,11 @@ A complete module for onboarding, organizing, and deploying volunteers across pr
    - Manage deployment details, attendance tracking, and duty rosters.
    - Record allowances, advances, and post-deployment reports.
 
-**[See Volunteer Management Documentation →](./onerc_vmms/docs/Volunteer-Management.md)**
+**[See Volunteer Management Documentation →](./Volunteer-Management)**
 
 ---
 
-## [Membership Management](./onerc_vmms/docs/Membership-Management.md)
+## [Membership Management](./Membership-Management)
 
 Empower your organization with structured membership tiers, renewals, and payments.
 
@@ -55,7 +55,7 @@ Empower your organization with structured membership tiers, renewals, and paymen
 
   - Automated reminders for renewals.
 
-**[See Membership Management Documentation →](./onerc_vmms/docs/Membership-Management.md)**
+**[See Membership Management Documentation →](./Membership-Management)**
 
 ---
 
@@ -68,7 +68,7 @@ Plan, publish, and manage internal, public, and private events — from registra
 - **Event Types**: Internal, Public, or Private.
 - **Registrations**: Track attendees and participation.
 
-**[See Event Management Documentation →](./onerc_vmms/docs/Events.md)**
+**[See Event Management Documentation →](./Events)**
 
 ---
 
@@ -90,7 +90,7 @@ A powerful tool for managing applications to internal and external opportunities
 
   - Multi-step application forms with dynamic validations.
 
-**[See Opportunity Applications Documentation →](./onerc_vmms/docs/Opportunities.md)**
+**[See Opportunity Applications Documentation →](./Opportunities)**
 
 ---
 
@@ -100,15 +100,15 @@ Explore the doctypes powering VMMS — structured to support flexibility and sca
 
 ### Core Doctypes & Customizations
 
-- [User](./onerc_vmms/docs/doctypes/User.md)
-- [Personnel](./onerc_vmms/docs/doctypes/Personnel.md)
-- [Settings](./onerc_vmms/docs/doctypes/Settings.md)
-- [Deployment Tool](./onerc_vmms/docs/Deployment-Tool.md)
-- [Deployment Terms of Reference](./onerc_vmms/docs/doctypes/TOR.md)
-- [Member](./onerc_vmms/docs/doctypes/Member.md)
-- [Membership](./onerc_vmms/docs/doctypes/Membership.md)
-- [Opportunity Opening](./onerc_vmms/docs/doctypes/Opportunity-Opening.md)
-- [Opportunity Applicant](./onerc_vmms/docs/doctypes/Opportunity-Applicant.md)
+- [User](./doctypes/User)
+- [Personnel](./doctypes/Personnel)
+- [Settings](./doctypes/Settings)
+- [Deployment Tool](./Deployment-Tool)
+- [Deployment Terms of Reference](./doctypes/TOR)
+- [Member](./doctypes/Member)
+- [Membership](./doctypes/Membership)
+- [Opportunity Opening](./doctypes/Opportunity-Opening)
+- [Opportunity Applicant](./doctypes/Opportunity-Applicant)
 
 ---
 
