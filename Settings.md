@@ -9,7 +9,7 @@ It controls automation and system-wide defaults related to **Membership Manageme
 
 These fields define how membership billing, invoicing, and communication are handled.
 
-![Details Overview](../images/settings.png)
+![Details Overview](./images/settings.png)
 
 ### Billing & Invoicing
 
@@ -77,7 +77,7 @@ These settings extend the standard ERPNext HR recruitment process to integrate *
 
 These options control visual appearance for the organization’s VMMS portal and internal desk.
 
-![Details Overview](../images/settings-branding.png)
+![Details Overview](./images/settings-branding.png)
 
 | Field          | Description                                           |
 | -------------- | ----------------------------------------------------- |

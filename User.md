@@ -10,7 +10,7 @@ These enhancements allow users to maintain up-to-date profiles that reflect thei
 
 Additionally, the extended profile supports dynamic updates, enabling users to continually refine their personal and professional information over time.
 
-![Useer Overview](../images/user/user.png)
+![Useer Overview](./images/user/user.png)
 
 ## Extended Profile Information
 
@@ -22,7 +22,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Number of Dependants**       | Int    | Number of dependant family members        |
 | **Consent to Use of Bio Data** | Check  | Permission for biometric data processing  |
 
-![Profile Overview](../images/user/profile.png)
+![Profile Overview](./images/user/profile.png)
 
 ## Address & Location Details
 
@@ -34,7 +34,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Administrative Location** | Link   | Specific administrative location          |
 | **Ward**                    | Link   | Local ward information                    |
 
-![Location Overview](../images/user/location.png)
+![Location Overview](./images/user/location.png)
 
 ## Citizenship & Identification
 
@@ -45,7 +45,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **ID Number**              | Data   | National identification number                |
 | **Country of Citizenship** | Link   | Country of citizenship                        |
 
-![Citizenship Overview](../images/user/citizenship.png)
+![Citizenship Overview](./images/user/citizenship.png)
 
 ---
 
@@ -57,7 +57,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | ------------- | ----------------- | ------------------------ |
 | **Languages** | Table MultiSelect | Languages spoken by user |
 
-![Language Overview](../images/user/language.png)
+![Language Overview](./images/user/language.png)
 
 ### Health Information
 
@@ -67,7 +67,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Allergies**    | Table | Medical allergies and reactions           |
 | **Disabilities** | Table | Disability information and accommodations |
 
-![Health Overview](../images/user/health.png)
+![Health Overview](./images/user/health.png)
 
 ---
 
@@ -80,7 +80,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Profession** | Link  | Professional field or occupation    |
 | **Education**  | Table | Academic qualifications and degrees |
 
-![Education Overview](../images/user/education.png)
+![Education Overview](./images/user/education.png)
 
 ### Skills & Certifications
 
@@ -92,7 +92,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Certification**     | Table             | Professional certifications and credentials |
 | **Courses**           | Table             | Professional courses and training           |
 
-![Skils Overview](../images/user/courses.png)
+![Skils Overview](./images/user/courses.png)
 
 ---
 
@@ -103,7 +103,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | **Work Experience** | Table | Employment history and positions     |
 | **Work References** | Table | Professional references and contacts |
 
-![Work Overview](../images/user/work.png)
+![Work Overview](./images/user/work.png)
 
 ---
 
@@ -113,7 +113,7 @@ Additionally, the extended profile supports dynamic updates, enabling users to c
 | ------------------------ | ----- | ----------------------------- |
 | **Supporting Documents** | Table | Additional required documents |
 
-![Documents Overview](../images/user/documents.png)
+![Documents Overview](./images/user/documents.png)
 
 ## Navigation
 

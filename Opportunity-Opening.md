@@ -5,7 +5,7 @@ This transition ensures compatibility with the Volunteer and Member Management S
 
 ---
 
-![Details Overview](../images/opening/details.png)
+![Details Overview](./images/opening/details.png)
 
 ## Extended Fields
 
@@ -19,7 +19,7 @@ This transition ensures compatibility with the Volunteer and Member Management S
 
 ### Education Requirements
 
-![Requirements Overview](../images/opening/requirements.png)
+![Requirements Overview](./images/opening/requirements.png)
 | Field | Type | Description |
 | ------------------------------------- | ------ | -------------------------------------------------------------------------- |
 | **Enable Auto-Grading** | Check | Activate automated application scoring system |
@@ -55,7 +55,7 @@ This transition ensures compatibility with the Volunteer and Member Management S
 
 ## Screening Questions
 
-![Questions Overview](../images/opening/questions.png)
+![Questions Overview](./images/opening/questions.png)
 
 | Field                   | Type   | Description                                    |
 | ----------------------- | ------ | ---------------------------------------------- |
@@ -68,7 +68,7 @@ This transition ensures compatibility with the Volunteer and Member Management S
 
 ## Notification Settings
 
-![Notification Overview](../images/opening/notification.png)
+![Notification Overview](./images/opening/notification.png)
 
 ### Rejection Notification Settings
 
