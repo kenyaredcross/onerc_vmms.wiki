@@ -67,10 +67,10 @@ Renewals occur directly through the portal:
 
 ## Related Documents
 
-- [User](./doctypes/User)
-- [Settings](./doctypes/Settings)
-- [Member](./doctypes/Member)
-- [Membership](./doctypes/Membership)
+- [User](./User)
+- [Settings](./Settings)
+- [Member](./Member)
+- [Membership](./Membership)
 
 ## Navigation
 

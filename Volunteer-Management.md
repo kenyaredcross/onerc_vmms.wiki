@@ -144,12 +144,12 @@ Volunteers, once onboarded, gain access to multiple standard ERPNext modules —
 
 ## Related Documents
 
-- [User](./doctypes/User)
-- [Personnel](./doctypes/Personnel)
-- [Settings](./doctypes/Settings)
+- [User](./User)
+- [Personnel](./Personnel)
+- [Settings](./Settings)
 - [Deployment Tool](./Deployment-Tool)
-- [Deployment Terms of Reference](./doctypes/TOR)
-- [Opportunity Applicant](./doctypes/Opportunity-Applicant)
+- [Deployment Terms of Reference](./TOR)
+- [Opportunity Applicant](./Opportunity-Applicant)
 
 ## Navigation
 

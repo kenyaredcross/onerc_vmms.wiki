@@ -100,15 +100,15 @@ Explore the doctypes powering VMMS — structured to support flexibility and sca
 
 ### Core Doctypes & Customizations
 
-- [User](./doctypes/User)
-- [Personnel](./doctypes/Personnel)
-- [Settings](./doctypes/Settings)
+- [User](./User)
+- [Personnel](./Personnel)
+- [Settings](./Settings)
 - [Deployment Tool](./Deployment-Tool)
-- [Deployment Terms of Reference](./doctypes/TOR)
-- [Member](./doctypes/Member)
-- [Membership](./doctypes/Membership)
-- [Opportunity Opening](./doctypes/Opportunity-Opening)
-- [Opportunity Applicant](./doctypes/Opportunity-Applicant)
+- [Deployment Terms of Reference](./TOR)
+- [Member](./Member)
+- [Membership](./Membership)
+- [Opportunity Opening](./Opportunity-Opening)
+- [Opportunity Applicant](./Opportunity-Applicant)
 
 ---
 

@@ -76,9 +76,9 @@ This ensures a consistent recruitment experience across all applicant types.
 
 ## Related Documents
 
-- [Opportunity Opening](./doctypes/Opportunity-Opening)
-- [Opportunity Applicant](./doctypes//Opportunity-Applicant)
-- [Settings](./doctypes//Settings)
+- [Opportunity Opening](./Opportunity-Opening)
+- [Opportunity Applicant](.//Opportunity-Applicant)
+- [Settings](.//Settings)
 
 ## Navigation
 
